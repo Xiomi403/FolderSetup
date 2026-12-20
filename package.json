@@ -1,6 +1,6 @@
 {
   "name": "com.xiomi403.foldersetup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "FolderSetup",
   "description": "Creates a standard folder structure (Assets/Game/...) right after a project is created, and restores missing default folders later.",
   "unity": "6000.0",
